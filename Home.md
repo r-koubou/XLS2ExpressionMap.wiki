@@ -29,6 +29,10 @@
 
 `python XLS2ExpressionMap.py <path/to/xlsx>`
 
+### Convert (via Win32 binary)
+
+`XLS2ExpressionMap.exe <path/to/xlsx>`
+
 ----
 
 Japanese
