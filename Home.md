@@ -14,10 +14,11 @@
 
     `$ pip install xlrd`
 
-### Make your Expression map with Spreadsheet editor (e.g. MS Excel)
+### Make your Expression map with Spreadsheet editor (e.g. MS Excel, Apple Numbers)
 
-1. Copy Template.xlsx to Yourfilename
+1. Copy Template/(Excel|Numbers)/Template.xlsx (or Template.numbers) to Yourfilename
 2. Edit Spreadsheet
+3. **Save as xlsx file**
 
 ####[NOTE]
 
@@ -25,11 +26,11 @@
 2. If multiple map in 1 file. copy a sheet.
 
 
-### Convert (via Python Script)
+### Convert (via Python Script ver)
 
 `python XLS2ExpressionMap.py <path/to/xlsx>`
 
-### Convert (via binary)
+### Convert (via binary ver)
 
 `win: XLS2ExpressionMap.exe <path/to/xlsx>`
 
@@ -53,10 +54,11 @@ Japanese
 
     `$ pip install xlrd`
 
-### Excelなどでシートを作成する
+### ExcelやNumbersなどでシートを作成する
 
-1. ファイル Template.xlsx を別名コピー
+1. Template/(Excel|Numbers)/Template.xlsx (またはTemplate.numbers) を別名コピー
 2. そのファイルを編集
+3. xlsxファイルとして保存
 
 ####[NOTE]
 
