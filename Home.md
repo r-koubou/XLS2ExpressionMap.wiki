@@ -4,7 +4,7 @@
 
 - Any OS (Python3 supported)
 
-    If you use Win32 binary version, not necessary installing Python3.
+    If you use binary version, not necessary installing Python3.
 
 ### Dependency( If use python script version)
 
@@ -29,9 +29,11 @@
 
 `python XLS2ExpressionMap.py <path/to/xlsx>`
 
-### Convert (via Win32 binary)
+### Convert (via binary)
 
-`XLS2ExpressionMap.exe <path/to/xlsx>`
+`win: XLS2ExpressionMap.exe <path/to/xlsx>`
+
+`mac: XLS2ExpressionMap <path/to/xlsx>`
 
 ----
 
@@ -41,7 +43,7 @@ Japanese
 
 - Python3が動作するOS
 
-     (Windows版のバイナリを使用する場合はPython3不要)
+     (バイナリ版を使用する場合はPython3不要)
 
 ### 依存ライブラリ（Pythonコマンドを使用する場合)
 
@@ -69,6 +71,8 @@ Japanese
 
 `python XLS2ExpressionMap.py <path/to/xlsx>`
 
-### 変換(Win版のバイナリを使用する場合)
+### 変換(バイナリ版使用する場合)
 
-`XLS2ExpressionMap.exe <path/to/xlsx>`
+`win: XLS2ExpressionMap.exe <path/to/xlsx>`
+
+`mac: XLS2ExpressionMap <path/to/xlsx>`
