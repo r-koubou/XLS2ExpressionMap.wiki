@@ -1,5 +1,9 @@
 \* Japanese follows the English
 
+## Download
+
+https://github.com/r-koubou/XLS2ExpressionMap/releases
+
 ## System Requirement
 
 - Any OS (Python3 supported)
@@ -39,6 +43,11 @@
 ----
 
 Japanese
+
+## ダウンロード
+
+https://github.com/r-koubou/XLS2ExpressionMap/releases
+
 
 ## システム要件
 
