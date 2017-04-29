@@ -24,7 +24,7 @@ https://github.com/r-koubou/XLS2ExpressionMap/releases
 2. Edit Spreadsheet
 3. **Save as xlsx file**
 
-####[NOTE]
+#### [NOTE]
 
 1. A sheet name is used as output expression map file name. (e.g. A sheet name is "Guitar", expression map filename is "Guitar.expressionmap"
 2. If multiple map in 1 file. copy a sheet.
@@ -84,7 +84,7 @@ https://github.com/r-koubou/XLS2ExpressionMap/releases
 2. そのファイルを編集
 3. xlsxファイルとして保存
 
-####[NOTE]
+#### [NOTE]
 
 1. シート名=エクスプレッションマップファイル名として出力します。
 
