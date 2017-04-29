@@ -6,7 +6,7 @@ https://github.com/r-koubou/XLS2ExpressionMap/releases
 
 ## System Requirement
 
-- Any OS (Python3 supported)
+- Any OS (Python3 required)
 
     If you use binary version, not necessary installing Python3.
 
@@ -39,6 +39,21 @@ https://github.com/r-koubou/XLS2ExpressionMap/releases
 `win: XLS2ExpressionMap.exe <path/to/xlsx>`
 
 `mac: XLS2ExpressionMap <path/to/xlsx>`
+
+## [NEW] Decode existing Expression Map file
+
+Since ver 0.0.7, avalable decode from existing Expression map to csv format (TAB separated).
+You can copy&paste to the Template spread sheet from the csv file.
+
+### Decode (via Python Script ver)
+
+`python ExpressionMap2Csv.py <path/to/expressionmap>`
+
+### Decode (via binary ver)
+
+`win: ExpressionMap2Csv.exe <path/to/expressionmap>`
+
+`mac: ExpressionMap2Csv <path/to/expressionmap>`
 
 ----
 
@@ -87,3 +102,18 @@ https://github.com/r-koubou/XLS2ExpressionMap/releases
 `win: XLS2ExpressionMap.exe <path/to/xlsx>`
 
 `mac: XLS2ExpressionMap <path/to/xlsx>`
+
+## [NEW] 既存 Expression Map ファイルからの逆変換
+
+バージョン 0.0.7 から既存の Expression map を タブ区切りの csv に逆変換できるようになりました。
+コピー＆ペーストでテンプレートのスプレッドシートに貼り付けることができます。
+
+### 変換(Pythonを使用する場合)
+
+`python ExpressionMap2Csv.py <path/to/expressionmap>`
+
+### 変換(バイナリ版使用する場合)
+
+`win: ExpressionMap2Csv.exe <path/to/expressionmap>`
+
+`mac: ExpressionMap2Csv <path/to/expressionmap>`
