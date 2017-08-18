@@ -4,10 +4,10 @@ Easy create a Cubase Exression map file (*.expressionmap)
 
 ### Features
 
-- Edit on spreadsheet app simply and quickly
-    - Provide template files for MS Excel and Apple Numbers
-
-- Manage multiple expression map files in 1 file
+- Edit on Excel spreadsheet app simply and quickly
+- This software is able to Manage multiple expression map files in 1 file.
+- Multiple MIDI Note supported ( *copy column )
+- Multiple MIDI CC supported ( *copy column )
 
 ## Download
 
@@ -15,51 +15,65 @@ https://github.com/r-koubou/XLS2ExpressionMap/releases
 
 ## System Requirement
 
-- Any OS (Python3 required)
+- Any OS (**Python3** required)
 
     If you use binary version, not necessary installing Python3.
 
-### Dependency( If use python script version)
+### Dependency(If use python script version)
 
-- xlrd ([https://pypi.python.org/pypi/xlrd](https://pypi.python.org/pypi/xlrd))
+- openpyxl ([https://pypi.python.org/pypi/openpyxl](https://pypi.python.org/pypi/openpyxl))
 
     How to install
 
-    `$ pip install xlrd`
+    `$ pip install openpyxl`
 
-### Make your Expression map with Spreadsheet editor (e.g. MS Excel, Apple Numbers)
+### Make your Expression map with Spreadsheet editor (Recommended: MS Excel, LibreOffice)
 
-1. Copy Template/(Excel|Numbers)/Template.xlsx (or Template.numbers) to Yourfilename
+1. Copy Template.xlsx to Yourfilename
 2. Edit Spreadsheet
 3. **Save as xlsx file**
 
 #### [NOTE]
 
-1. A sheet name is used as output expression map file name. (e.g. A sheet name is "Guitar", expression map filename is "Guitar.expressionmap"
-2. If multiple map in 1 file. copy a sheet.
+1. A sheet name is used as output expression map file name. (e.g. If a sheet name is "Guitar", expression map filename is "Guitar.expressionmap"
+2. If you will manage multiple map in 1 file, copy a sheet.
 
 
 ### Convert (via Python Script ver)
 
-`python XLS2ExpressionMap.py <path/to/xlsx>`
+- macOS, Unix/Linux
+
+    `XLS2ExpressionMap.sh <path/to/xlsx>`
+
+- Windows
+
+    `XLS2ExpressionMap.bat <path/to/xlsx>`
 
 ### Convert (via binary ver)
 
-`win: XLS2ExpressionMap.exe <path/to/xlsx>`
+- macOS, Unix/Linux
 
-`mac: XLS2ExpressionMap <path/to/xlsx>`
+    `XLS2ExpressionMap <path/to/xlsx>`
 
-## [NEW] Decode existing Expression Map file
+- Windows
 
-Since ver 0.0.7, avalable decode from existing Expression map to csv format (TAB separated).
-You can copy&paste to the Template spread sheet from the csv file.
+    `XLS2ExpressionMap.exe <path/to/xlsx>`
 
-### Decode (via Python Script ver)
 
-`python ExpressionMap2Csv.py <path/to/expressionmap>`
+## Build to binary version from source
 
-### Decode (via binary ver)
+If binary version does not work and you want to use binary version, do following.
 
-`win: ExpressionMap2Csv.exe <path/to/expressionmap>`
+### Requirement
 
-`mac: ExpressionMap2Csv <path/to/expressionmap>`
+* GNU Make
+
+### STEPS
+
+1. Launch terminal / cmd.exe. And change a current directory to this software's root.
+2. Type a command:
+
+    `make depend`
+    `make convert`
+
+3. Binary files will be created in ./build folder
