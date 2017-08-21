@@ -11,7 +11,7 @@ Easy create a Cubase Exression map file (*.expressionmap)
 
 ## Download
 
-https://github.com/r-koubou/XLS2ExpressionMap/releases
+[https://github.com/r-koubou/XLS2ExpressionMap/releases](https://github.com/r-koubou/XLS2ExpressionMap/releases)
 
 ## System Requirement
 
@@ -67,10 +67,11 @@ If binary version does not work and you want to use binary version, do following
 ### Requirement
 
 * GNU Make
+* Python3
 
 ### STEPS
 
-1. Launch terminal / cmd.exe. And change a current directory to this software's root.
+1. Launch terminal(macOS,Unix,Linux) / cmd.exe(Windows). And change a current directory to this software's root.
 2. Type a command:
 
     `make depend`

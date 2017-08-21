@@ -15,7 +15,7 @@
 
 ## ダウンロード
 
-https://github.com/r-koubou/XLS2ExpressionMap/releases
+[https://github.com/r-koubou/XLS2ExpressionMap/releases](https://github.com/r-koubou/XLS2ExpressionMap/releases)
 
 
 ## システム要件
@@ -26,7 +26,7 @@ https://github.com/r-koubou/XLS2ExpressionMap/releases
 
 ### 依存ライブラリ（Pythonコマンドを使用する場合)
 
-- xlrd ([https://pypi.python.org/pypi/xlrd](https://pypi.python.org/pypi/xlrd))
+- openpyxl ([https://pypi.python.org/pypi/openpyxl](https://pypi.python.org/pypi/openpyxl))
 
     インストール方法
 
@@ -74,10 +74,11 @@ https://github.com/r-koubou/XLS2ExpressionMap/releases
 ### 必要なもの
 
 * GNU Make
+* Python3
 
 ### 手順
 
-1. ターミナル・コマンドプロンプトを起動し、カレントディレクトリをこのソフトウェアの直下に移動
+1. ターミナル(macOS,Unix,Linux)・コマンドプロンプト(Windows)を起動し、カレントディレクトリをこのソフトウェアの直下に移動
 2. 下記コマンドを実行
 
     `make depend`
