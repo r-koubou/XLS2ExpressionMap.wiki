@@ -17,7 +17,7 @@
 - [日本語](MultipleColumn-(Ja))
 
 
-### IMPORTANT (since ver 0.5.0)
+## IMPORTANT (since ver 0.5.0)
 
 #### Specification has changed
 
