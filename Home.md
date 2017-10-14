@@ -34,15 +34,3 @@ You can previous version download from [https://github.com/r-koubou/XLS2Expressi
 しかしながら、仕様は類似していますので移行は困難ではありません。
 
 もし以前のバージョンを使用したい場合は [https://github.com/r-koubou/XLS2ExpressionMap/releases/tag/ver-0.0.7](https://github.com/r-koubou/XLS2ExpressionMap/releases/tag/ver-0.0.7) からダウンロードしてください。
-
-#### Changed dependency library
-
-[xlrd](https://pypi.python.org/pypi/xlrd) to [openpyxl](https://pypi.python.org/pypi/openpyxl).
-
-If you run python script version, install [openpyxl](https://pypi.python.org/pypi/openpyxl) python module.
-
-`$ pip install openpyxl`
-
-[xlrd](https://pypi.python.org/pypi/xlrd) から [openpyxl](https://pypi.python.org/pypi/openpyxl) に変更となりました。Pythonスクリプトとして実行する場合は [openpyxl](https://pypi.python.org/pypi/openpyxl) Python モジュールをインストールしてください。
-
-`$ pip install openpyxl`

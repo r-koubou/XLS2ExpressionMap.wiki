@@ -20,21 +20,12 @@
 
 ## システム要件
 
-- Python3が動作するOS
-
-     (バイナリ版を使用する場合はPython3不要)
-
-### 依存ライブラリ（Pythonコマンドを使用する場合)
-
-- openpyxl ([https://pypi.python.org/pypi/openpyxl](https://pypi.python.org/pypi/openpyxl))
-
-    インストール方法
-
-    `$ pip install openpyxl`
+- Windows: Windows 7 SP1 以上
+- macOS: 10.10 以上
 
 ### シートを編集・作成する
 
-1. Template.xlsx を別名コピー
+1. Template/Template.xlsx を別名コピー
 2. そのファイルを編集
 3. xlsxファイルとして保存
 
@@ -47,41 +38,16 @@
 2. 複数のシートに対応しているので１ファイルで管理できます。シートをコピーしてお使い下さい。
 
 
-### 変換(Pythonを使用する場合)
+### 変換
 
-- macOS, Unix/Linux
+#### GUI版
 
-    `XLS2ExpressionMap.sh <path/to/xlsx>`
+ウインドウに xlsx ファイルをドラッグ・アンド・ドロップすると変換が開始されます。
 
-- Windows
+![](assets/img/gui_dnd.gif)
 
-    `XLS2ExpressionMap.bat <path/to/xlsx>`
+#### コマンドライン版(CLI)
 
-### 変換(バイナリ版使用する場合)
+`XLS2ExpressionMap <path/to/xlsx>`
 
-- macOS, Unix/Linux
-
-    `XLS2ExpressionMap <path/to/xlsx>`
-
-- Windows
-
-    `XLS2ExpressionMap.exe <path/to/xlsx>`
-
-## ソースファイルからバイナリ版を作成する
-
-もし、バイナリ版が動作しない場合、かつバイナリ版を使用したい場合は以下の手順でビルドを行って下さい。
-
-### 必要なもの
-
-* GNU Make
-* Python3
-
-### 手順
-
-1. ターミナル(macOS,Unix,Linux)・コマンドプロンプト(Windows)を起動し、カレントディレクトリをこのソフトウェアの直下に移動
-2. 下記コマンドを実行
-
-    `make depend`
-    `make convert`
-
-3. ./build フォルダ以下にバイナリ版一式が作成されまます
+![](assets/img/cli_convert.gif)
