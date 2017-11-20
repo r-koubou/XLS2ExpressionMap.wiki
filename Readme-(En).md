@@ -4,14 +4,14 @@ Easy create a Cubase Exression map file (*.expressionmap)
 
 ### Features
 
-- Edit on Excel spreadsheet app simply and quickly
+- Edit articulation on spreadsheet app simply and quickly
 - This software is able to Manage multiple expression map files in 1 file.
 - Multiple MIDI Note supported ( *copy column )
 - Multiple MIDI CC supported ( *copy column )
 
 ## Download
 
-[https://github.com/r-koubou/XLS2ExpressionMap/releases](https://github.com/r-koubou/XLS2ExpressionMap/releases)
+[https://github.com/r-koubou/XLS2ExpressionMap/releases/latest](https://github.com/r-koubou/XLS2ExpressionMap/releases/latest)
 
 ## System Requirement
 
@@ -39,6 +39,8 @@ Drag and Drop xlsx file to window.
 
 ### Command line version (CLI)
 
-`XLS2ExpressionMap <path/to/xlsx>`
+`path/to/XLS2ExpressionMap <path/to/xlsx>`
+
+Easy of use: Add command "XLS2ExpressionMap" to environment variable "PATH".
 
 ![](assets/img/cli_convert.gif)

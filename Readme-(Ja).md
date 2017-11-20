@@ -2,7 +2,7 @@
 
 簡単に Cubase Exression map ファイル (*.expressionmap) を生成します
 
-### Features
+### 機能
 
 - スプレッドシート上で手軽かつシンプルに編集管理が行なえます
     - 編集には MS Excel、または Libra Office を推奨します。
@@ -15,7 +15,7 @@
 
 ## ダウンロード
 
-[https://github.com/r-koubou/XLS2ExpressionMap/releases](https://github.com/r-koubou/XLS2ExpressionMap/releases)
+[https://github.com/r-koubou/XLS2ExpressionMap/releases/latest](https://github.com/r-koubou/XLS2ExpressionMap/releases/latest)
 
 
 ## システム要件
@@ -48,6 +48,7 @@
 
 #### コマンドライン版(CLI)
 
-`XLS2ExpressionMap <path/to/xlsx>`
+`/path/to/XLS2ExpressionMap <path/to/xlsx>`
+推奨：環境変数PATHにXLS2ExpressionMapを通しておくとコマンド呼び出しが楽です。
 
 ![](assets/img/cli_convert.gif)
