@@ -8,10 +8,10 @@
 
 ## Readme & Usage
 
-- [English](Readme-(En))
-- [日本語](Readme-(Ja))
+- [English](01_Readme-(En))
+- [日本語](01_Readme-(Ja))
 
 ## Multiple value setting (MIDI Note, MIDI CC etc)
 
-- [English](MultipleColumn-(En))
-- [日本語](MultipleColumn-(Ja))
+- [English](02_MultipleColumn-(En))
+- [日本語](02_MultipleColumn-(Ja))
