@@ -1,5 +1,19 @@
 ## 複数の MIDI Note, MIDI CC, Program Change を追加する
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [注意](#%E6%B3%A8%E6%84%8F)
+- [MIDI Note](#midi-note)
+- [MIDI CC](#midi-cc)
+- [Program Change](#program-change)
+- [例](#%E4%BE%8B)
+  - [２つの MIDI ノートを設定する](#%EF%BC%92%E3%81%A4%E3%81%AE-midi-%E3%83%8E%E3%83%BC%E3%83%88%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B)
+  - [３つの MIDI CC を設定する](#%EF%BC%93%E3%81%A4%E3%81%AE-midi-cc-%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 列の追加、列の名前を更新するだけです。
 
 ### 注意

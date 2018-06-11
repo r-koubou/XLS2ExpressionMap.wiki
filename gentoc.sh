@@ -1,0 +1,3 @@
+#!/bin/bash
+
+doctoc ./*.md

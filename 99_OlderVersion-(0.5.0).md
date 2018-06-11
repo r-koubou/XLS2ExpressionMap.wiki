@@ -1,3 +1,13 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Older version (before v0.5.0)](#older-version-before-v050)
+- [Since ver 0.5.0](#since-ver-050)
+    - [Specification has changed](#specification-has-changed)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Older version (before v0.5.0)
 
 DEPRECATED:

@@ -2,6 +2,20 @@
 
 It's simple. You need to only add column and update column name.
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [NOTE](#note)
+- [MIDI Note](#midi-note)
+- [MIDI CC](#midi-cc)
+- [Program Change](#program-change)
+- [e.g.](#eg)
+  - [Two MIDI Note mapping](#two-midi-note-mapping)
+  - [Three MIDI CC mapping](#three-midi-cc-mapping)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ### NOTE
 
 You need to increase new column name suffix number. (2, 3, 4, .....)
