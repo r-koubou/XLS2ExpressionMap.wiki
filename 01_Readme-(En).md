@@ -15,12 +15,11 @@
   - [Convert](#convert)
   - [GUI version](#gui-version)
   - [Command line version (CLI)](#command-line-version-cli)
-- [Run python script version](#run-python-script-version)
-  - [Overview](#overview-1)
+- [How to Run](#how-to-run)
   - [Require](#require)
-  - [For power user](#for-power-user)
+  - [Install Libraries](#install-libraries)
     - [Main script files](#main-script-files)
-  - [Install](#install)
+- [How to create a executable (optional)](#how-to-create-a-executable-optional)
     - [1. Windows user](#1-windows-user)
     - [2. macOS, Unix, Linux user](#2-macos-unix-linux-user)
   - [Run](#run)
@@ -76,18 +75,14 @@ Easy of use: Add command "XLS2ExpressionMap" to environment variable "PATH".
 
 ![](assets/img/cli_convert.gif)
 
-## Run python script version
-
-### Overview
-
-If executable version doesn't work or you want to run as python script, please read following steps.
+## How to Run
 
 ### Require
 
 - Python 3.4 or higher
 - Internet connection for install external library
 
-### For power user
+### Install Libraries
 
 Please read NOTICE file for dependencies of Python library.
 
@@ -96,7 +91,10 @@ Typically following library is required.
 * **openpyxl** (Required)
 * kivy (Optional. If use GUI version)
 
-If you understand python & pip well, You don't have to be read following steps.
+~~~
+pip install openpyxl
+pip install kivy
+~~~
 
 #### Main script files
 
@@ -104,7 +102,7 @@ If you understand python & pip well, You don't have to be read following steps.
 * convert\_gui\_main.py (GUI)
 
 
-### Install
+## How to create a executable (optional)
 
 #### 1. Windows user
 
