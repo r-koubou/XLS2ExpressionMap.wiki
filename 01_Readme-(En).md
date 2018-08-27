@@ -19,7 +19,7 @@
   - [Require](#require)
   - [Install Libraries](#install-libraries)
     - [Main script files](#main-script-files)
-- [How to create a executable (optional)](#how-to-create-a-executable-optional)
+- [How to create an executable (optional)](#how-to-create-an-executable-optional)
     - [1. Windows user](#1-windows-user)
     - [2. macOS, Unix, Linux user](#2-macos-unix-linux-user)
   - [Run](#run)
@@ -102,7 +102,7 @@ pip install kivy
 * convert\_gui\_main.py (GUI)
 
 
-## How to create a executable (optional)
+## How to create an executable (optional)
 
 #### 1. Windows user
 
