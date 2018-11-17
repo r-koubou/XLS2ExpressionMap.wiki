@@ -152,7 +152,7 @@ Call following command.
 In command prompt
 
 ~~~ batch
-XLS2ExpressionMap-CLI.bat <path/to/xlsx>
+XLS2ExpressionMap.bat <path/to/xlsx>
 ~~~
 
 #### macOS, Unix, Linux user
@@ -160,7 +160,7 @@ XLS2ExpressionMap-CLI.bat <path/to/xlsx>
 In terminal
 
 ~~~ bash
-XLS2ExpressionMap-CLI.sh <path/to/xlsx>
+XLS2ExpressionMap.sh <path/to/xlsx>
 ~~~
 
-Note: XLS2ExpressionMap-CLI.sh uses **/bin/sh**
+Note: XLS2ExpressionMap.sh uses **/bin/sh**
